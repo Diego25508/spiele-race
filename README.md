@@ -34,7 +34,7 @@ Einzelne Teile: `scripts/daten_bauen.py`, `scripts/quellen_bauen.py`, `scripts/l
 
 **Was als geschätzt gilt (`geschaetzt = ja`).**
 1. Monate zwischen zwei belegten Werten: lineare Interpolation.
-2. Vor dem ersten Beleg: lineare Rampe ab Release bzw. Durchbruch (Fortnite BR 09/2017, Valorant 06/2020, Among Us 06/2020, PUBG Mobile 03/2018, Candy Crush 04/2012, Subway Surfers 05/2012, Angry Birds 12/2009); bei allen anderen Spielen wird der erste Wert höchstens 6 Monate rückwärts gehalten.
+2. Vor dem ersten Beleg: lineare Rampe ab Release bzw. Durchbruch (Fortnite BR 09/2017, Valorant 06/2020, Among Us 06/2020, PUBG Mobile 03/2018, Candy Crush 04/2012, Subway Surfers 05/2012, Angry Birds 12/2009); bei allen anderen Spielen wird der erste Wert höchstens 6 Monate rückwärts gehalten (nie vor dem Erscheinen des Spiels).
 3. Nach dem letzten Beleg wird der Wert höchstens 18 Monate gehalten. Danach fällt das Spiel aus der Wertung, weil keine Zahlen mehr existieren. Lieber eine Lücke als eine erfundene Zahl.
 4. Belegte Werte, die selbst nur Schätzungen von Dritten sind (SuperData, Business of Apps, Sacra, Tracker-Seiten), sind ebenfalls `ja` und in `quellen.md` mit * markiert.
 
@@ -59,4 +59,4 @@ Einzelne Teile: `scripts/daten_bauen.py`, `scripts/quellen_bauen.py`, `scripts/l
 ## Kennzahlen des Datensatzes
 
 - 21 Spiele, 108 belegte Ankerwerte aus öffentlichen Quellen (davon 17 Drittanbieter-Schätzungen)
-- 1.567 Monatswerte in `spiele.csv`, davon 1.477 (94,3 %) interpoliert, fortgeschrieben oder Drittanbieter-Schätzung
+- 1.561 Monatswerte in `spiele.csv`, davon 1.471 (94,2 %) interpoliert, fortgeschrieben oder Drittanbieter-Schätzung

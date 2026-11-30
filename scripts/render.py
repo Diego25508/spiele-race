@@ -253,7 +253,7 @@ def lesbare_textfarbe(rgb):
     return (20, 20, 28) if 0.299 * r + 0.587 * g + 0.114 * b > 190 else (255, 255, 255)
 
 
-def statischer_hintergrund(kat):
+def statischer_hintergrund(kat, teil=None):
     img = Image.new("RGBA", (W, H))
     d = ImageDraw.Draw(img)
     for y in range(H):
@@ -269,7 +269,7 @@ def statischer_hintergrund(kat):
     cfg = KATEGORIEN[kat]
     # Kopfzeile: Kategorie-Pille, Titel, Zeitraum
     d = ImageDraw.Draw(img)
-    pill_t = cfg["sub"]
+    pill_t = cfg["sub"] + (f" · TEIL {teil}" if teil else "")
     tw = d.textlength(pill_t, font=F_SUB)
     px0, py0 = (W - tw) / 2 - 22, 64
     d.rounded_rectangle([px0, py0, px0 + tw + 44, py0 + 44], radius=22, fill=ACCENT + (255,))
@@ -445,6 +445,7 @@ def main():
     ap.add_argument("--out", default=None)
     ap.add_argument("--frames", default=None, help="Kommagetrennte Monate (JJJJ-MM[@t]) nur als PNG exportieren")
     ap.add_argument("--png-dir", default=os.path.join(ROOT, "qa"))
+    ap.add_argument("--teil", default=None, help='z. B. "1/3" – erscheint in der Kategorie-Pille')
     args = ap.parse_args()
 
     kat = args.kategorie
@@ -452,7 +453,7 @@ def main():
     alle_monate = sorted(daten) if daten else [m2i(args.von)]
     m0 = m2i(args.von)
     m1 = m2i(args.bis) if args.bis else max(alle_monate)
-    bg = statischer_hintergrund(kat)
+    bg = statischer_hintergrund(kat, args.teil)
 
     if args.frames:
         os.makedirs(args.png_dir, exist_ok=True)

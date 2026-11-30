@@ -47,7 +47,8 @@ def main():
             for mi in range(r0, a):
                 werte[mi] = (va * (mi - r0) / (a - r0), f"Rampe ab Start {cfg['rampe_ab']} bis Beleg {i2m(a)} (interpoliert)", "ja")
         else:
-            for mi in range(a - HALTEN_VOR, a):
+            release = m2i(cfg["plattformen"][0][0])  # nie vor Erscheinen des Spiels
+            for mi in range(max(a - HALTEN_VOR, release), a):
                 werte[mi] = (va, f"Wert von {i2m(a)} rückwärts gehalten", "ja")
         b, vb, qb, _ = pts[-1]
         for mi in range(b + 1, b + HALTEN_NACH + 1):
