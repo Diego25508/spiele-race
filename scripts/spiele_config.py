@@ -24,4 +24,6 @@ SPIELE = {
     "Subway Surfers":    dict(farbe="#00A6ED", rampe_ab="2012-05", plattformen=[("2012-05", "Mobile")], logo="Subway Surfers logo"),
     "Among Us":          dict(farbe="#C51111", rampe_ab="2020-06", plattformen=[("2018-06", "PC/Mobile"), ("2020-12", "PC/Konsole/Mobile")], logo="Among Us logo"),
     "Mobile Legends":    dict(farbe="#3D5AFE", rampe_ab=None, plattformen=[("2016-07", "Mobile")], logo="Mobile Legends logo"),
+    "GTA 5":             dict(farbe="#2E9E4F", rampe_ab=None, plattformen=[("2013-09", "Konsole"), ("2015-04", "PC/Konsole")], logo="Grand Theft Auto V logo"),
+    "GTA 6":             dict(farbe="#FF5EA8", rampe_ab=None, plattformen=[("2026-11", "Konsole")], logo="Grand Theft Auto VI logo"),
 }

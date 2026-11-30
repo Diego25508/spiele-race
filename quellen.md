@@ -1,6 +1,6 @@
 # Quellen
 
-Kennzahl: monatlich aktive Spieler (MAU). Zwischen belegten Monaten wurde linear interpoliert; diese Werte sind als geschätzt markiert (data/spiele.csv). Mit * markierte Werte sind Schätzungen von Drittanbietern (z. B. SuperData, Business of Apps, Sacra, Tracker-Seiten). World of Warcraft: Abonnentenzahlen. Call of Duty ab 2015: MAU des Activision-Segments (überwiegend Call of Duty, ab Q4/2019 inkl. CoD Mobile). League of Legends bis 2016, danach keine reinen LoL-Zahlen veröffentlicht.
+Kennzahl: monatlich aktive Spieler (MAU). Zwischen belegten Monaten wurde linear interpoliert; diese Werte sind als geschätzt markiert (data/spiele.csv). Mit * markierte Werte sind Schätzungen von Drittanbietern (z. B. SuperData, Business of Apps, Sacra, Tracker-Seiten). World of Warcraft: Abonnentenzahlen. Call of Duty ab 2015: MAU des Activision-Segments (überwiegend Call of Duty, ab Q4/2019 inkl. CoD Mobile). League of Legends bis 2016, danach keine reinen LoL-Zahlen veröffentlicht. GTA 5: Take-Two hat nie MAU veröffentlicht; 2015 offiziell 8 Mio. Spieler pro WOCHE in GTA Online (Untergrenze), 2025 Schätzung von Ampere Analysis. GTA 6: erschienen am 19.11.2026; Sony: über 39 Mio. verschiedene PS5-Spieler in den ersten vier Tagen (Untergrenze, ohne Xbox).
 
 ## Among Us
 - Nov 2020: 500 Mio. – https://www.innersloth.com/press-kit-among-us/
@@ -67,6 +67,13 @@ Kennzahl: monatlich aktive Spieler (MAU). Zwischen belegten Monaten wurde linear
 - Okt 2023: 35 Mio.* – https://sacra.com/research/fortnite-at-120m-maus/
 - Nov 2023: 100 Mio. – https://widgets.sportskeeda.com/fortnite/dead-game-right-community-reacts-fortnite-surpassing-100-million-monthly-active-users
 - Jun 2026: 75 Mio. – https://www.pcgamer.com/au/how-many-people-are-playing-fortnite
+
+## GTA 5
+- Sep 2015: 8 Mio. – https://www.gamespot.com/articles/gta-5s-online-mode-has-8-million-players-per-week-/1100-6432029/
+- Jun 2025: 18,3 Mio.* – https://www.shanethegamer.com/research/gta-online-statistics/
+
+## GTA 6
+- Nov 2026: 39 Mio. – https://www.pushsquare.com/news/2026/11/gta-6-officially-the-biggest-launch-in-playstation-history-with-over-39-million-players
 
 ## Honor of Kings
 - Mär 2019: 119 Mio. – https://statista.com/statistics/1004699/china-number-of-monthly-active-users-of-tencent-mobile-game-honour-of-kings

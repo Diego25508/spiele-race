@@ -18,5 +18,6 @@ Alle Logos stammen von Wikimedia Commons. Marken gehören den jeweiligen Rechtei
 | Honor of Kings | [Honor of Kings Wordmark Logo.png](https://commons.wikimedia.org/wiki/File:Honor_of_Kings_Wordmark_Logo.png) | Public domain | Level Infinite and TiMi Studios |
 | PUBG Mobile | [PUBG Mobile simple logo black.svg](https://commons.wikimedia.org/wiki/File:PUBG_Mobile_simple_logo_black.svg) | Public domain | Krafton; Level Infinite; LightSpeed Studios |
 | Among Us | [Among Us Logo.svg](https://commons.wikimedia.org/wiki/File:Among_Us_Logo.svg) | Public domain | InnerSloth LLC, originally uploaded by User:RiskiMuhammad11 |
+| GTA 6 | [Grand Theft Auto VI logo.svg](https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_VI_logo.svg) | siehe Dateiseite |  |
 
-**Ohne Logo (Initialen-Kreis im Video):** World of Warcraft, CityVille, FarmVille, Texas HoldEm Poker, Candy Crush Saga, Subway Surfers, Mobile Legends
+**Ohne Logo (Initialen-Kreis im Video):** World of Warcraft, CityVille, FarmVille, Texas HoldEm Poker, Candy Crush Saga, Subway Surfers, Mobile Legends, GTA 5

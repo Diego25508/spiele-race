@@ -8,6 +8,7 @@ Animierte Bar-Chart-Race-Videos (Hochformat 1080×1920, 30 fps, 0,6 s pro Monat)
 | `videos/pc.mp4` | Spiele, die im jeweiligen Monat auf PC verfügbar waren |
 | `videos/konsole.mp4` | Spiele, die im jeweiligen Monat auf Konsole verfügbar waren |
 | `videos/mobile.mp4` | Spiele, die im jeweiligen Monat auf Smartphone/Tablet verfügbar waren |
+| `videos/alle_teile/` | `alle.mp4` in drei Teilen: 2011–2015, 2016–2020, 2021–2026 |
 | `quellen.md` | alle Quellen, zum Kopieren in die Videobeschreibung |
 | `data/anker.csv` | die recherchierten, belegten Werte (Ankerpunkte) mit Quelle |
 | `data/spiele.csv` | Monatsreihe: `monat, spiel, plattform, spieler, quelle, geschaetzt` |
@@ -31,6 +32,8 @@ Einzelne Teile: `scripts/daten_bauen.py`, `scripts/quellen_bauen.py`, `scripts/l
 - *Angry Birds*: Rovio-MAU über alle Angry-Birds-Titel.
 - *Honor of Kings*: 2019 und 2024 nur China, 2025 weltweit.
 - *CityVille, FarmVille, Texas HoldEm Poker*: Facebook-MAU laut AppData.
+- *GTA 5*: Take-Two/Rockstar haben nie MAU veröffentlicht. Offiziell gibt es nur „8 Millionen Spieler pro Woche“ in GTA Online (Take-Two, Quartal bis 09/2015), als Untergrenze eingetragen, sowie die Drittanbieter-Schätzung von Ampere Analysis für 2025 (18,3 Mio.). Die tatsächliche MAU dürfte höher liegen.
+- *GTA 6*: erschienen am 19.11.2026. Sony meldet über 39 Mio. verschiedene PS5-Spieler in den ersten vier Tagen. Das ist eine Untergrenze für November 2026 (ohne Xbox), deshalb erscheint GTA 6 erst im letzten Monat.
 
 **Was als geschätzt gilt (`geschaetzt = ja`).**
 1. Monate zwischen zwei belegten Werten: lineare Interpolation.
@@ -58,5 +61,5 @@ Einzelne Teile: `scripts/daten_bauen.py`, `scripts/quellen_bauen.py`, `scripts/l
 
 ## Kennzahlen des Datensatzes
 
-- 21 Spiele, 108 belegte Ankerwerte aus öffentlichen Quellen (davon 17 Drittanbieter-Schätzungen)
-- 1.561 Monatswerte in `spiele.csv`, davon 1.471 (94,2 %) interpoliert, fortgeschrieben oder Drittanbieter-Schätzung
+- 23 Spiele, 111 belegte Ankerwerte aus öffentlichen Quellen (davon 18 Drittanbieter-Schätzungen)
+- 1.703 Monatswerte in `spiele.csv`, davon 1.611 (94,6 %) interpoliert, fortgeschrieben oder Drittanbieter-Schätzung

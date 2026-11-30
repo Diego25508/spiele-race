@@ -374,6 +374,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-03,League of Legends,PC,81437500,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-03,Call of Duty,PC/Konsole,45142857,interpoliert zwischen 2012-03 und 2015-09,ja
 2015-03,Dota 2,PC,11235294,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-03,GTA 5,Konsole,8000000,Wert von 2015-09 rückwärts gehalten,ja
 2015-03,World of Warcraft,PC,7100000,https://www.pcgamer.com/au/world-of-warcraft-sheds-3-million-subscribers,nein
 2015-04,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-04,Candy Crush Saga,PC/Mobile,153472727,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -381,6 +382,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-04,League of Legends,PC,82468750,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-04,Call of Duty,PC/Konsole,45285714,interpoliert zwischen 2012-03 und 2015-09,ja
 2015-04,Dota 2,PC,11352941,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-04,GTA 5,PC/Konsole,8000000,Wert von 2015-09 rückwärts gehalten,ja
 2015-04,World of Warcraft,PC,6600000,interpoliert zwischen 2015-03 und 2015-06,ja
 2015-05,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-05,Candy Crush Saga,PC/Mobile,154581818,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -388,6 +390,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-05,League of Legends,PC,83500000,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-05,Call of Duty,PC/Konsole,45428571,interpoliert zwischen 2012-03 und 2015-09,ja
 2015-05,Dota 2,PC,11470588,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-05,GTA 5,PC/Konsole,8000000,Wert von 2015-09 rückwärts gehalten,ja
 2015-05,World of Warcraft,PC,6100000,interpoliert zwischen 2015-03 und 2015-06,ja
 2015-06,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-06,Candy Crush Saga,PC/Mobile,155690909,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -395,6 +398,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-06,League of Legends,PC,84531250,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-06,Call of Duty,PC/Konsole,45571429,interpoliert zwischen 2012-03 und 2015-09,ja
 2015-06,Dota 2,PC,11588235,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-06,GTA 5,PC/Konsole,8000000,Wert von 2015-09 rückwärts gehalten,ja
 2015-06,World of Warcraft,PC,5600000,https://www.gamespot.com/articles/world-of-warcraft-loses-another-15-million-subscri/1100-6429463/,nein
 2015-07,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-07,Candy Crush Saga,PC/Mobile,156800000,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -402,6 +406,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-07,League of Legends,PC,85562500,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-07,Call of Duty,PC/Konsole,45714286,interpoliert zwischen 2012-03 und 2015-09,ja
 2015-07,Dota 2,PC,11705882,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-07,GTA 5,PC/Konsole,8000000,Wert von 2015-09 rückwärts gehalten,ja
 2015-07,World of Warcraft,PC,5566667,interpoliert zwischen 2015-06 und 2015-09,ja
 2015-08,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-08,Candy Crush Saga,PC/Mobile,157909091,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -409,6 +414,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-08,League of Legends,PC,86593750,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-08,Call of Duty,PC/Konsole,45857143,interpoliert zwischen 2012-03 und 2015-09,ja
 2015-08,Dota 2,PC,11823529,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-08,GTA 5,PC/Konsole,8000000,Wert von 2015-09 rückwärts gehalten,ja
 2015-08,World of Warcraft,PC,5533333,interpoliert zwischen 2015-06 und 2015-09,ja
 2015-09,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-09,Candy Crush Saga,PC/Mobile,159018182,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -416,6 +422,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-09,League of Legends,PC,87625000,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-09,Call of Duty,PC/Konsole,46000000,https://www.fool.com/investing/2018/08/27/is-this-activision-blizzards-biggest-weakness.aspx,nein
 2015-09,Dota 2,PC,11941176,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-09,GTA 5,PC/Konsole,8000000,https://www.gamespot.com/articles/gta-5s-online-mode-has-8-million-players-per-week-/1100-6432029/,nein
 2015-09,World of Warcraft,PC,5500000,https://www.pcgamer.com/this-is-the-last-world-of-warcraft-subscriber-report-you-will-ever-read,nein
 2015-10,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-10,Candy Crush Saga,PC/Mobile,160127273,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -423,6 +430,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-10,League of Legends,PC,88656250,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-10,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2015-10,Dota 2,PC,12058824,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-10,GTA 5,PC/Konsole,8088034,interpoliert zwischen 2015-09 und 2025-06,ja
 2015-10,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2015-11,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-11,Candy Crush Saga,PC/Mobile,161236364,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -430,6 +438,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-11,League of Legends,PC,89687500,interpoliert zwischen 2014-01 und 2016-09,ja
 2015-11,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2015-11,Dota 2,PC,12176471,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-11,GTA 5,PC/Konsole,8176068,interpoliert zwischen 2015-09 und 2025-06,ja
 2015-11,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2015-12,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2015-12,Candy Crush Saga,PC/Mobile,162345455,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -438,6 +447,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2015-12,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2015-12,Minecraft,PC/Konsole/Mobile,40000000,Wert von 2016-06 rückwärts gehalten,ja
 2015-12,Dota 2,PC,12294118,interpoliert zwischen 2015-01 und 2016-06,ja
+2015-12,GTA 5,PC/Konsole,8264103,interpoliert zwischen 2015-09 und 2025-06,ja
 2015-12,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-01,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2016-01,Candy Crush Saga,PC/Mobile,163454545,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -446,6 +456,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-01,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2016-01,Minecraft,PC/Konsole/Mobile,40000000,Wert von 2016-06 rückwärts gehalten,ja
 2016-01,Dota 2,PC,12411765,interpoliert zwischen 2015-01 und 2016-06,ja
+2016-01,GTA 5,PC/Konsole,8352137,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-01,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-02,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2016-02,Candy Crush Saga,PC/Mobile,164563636,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -454,6 +465,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-02,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2016-02,Minecraft,PC/Konsole/Mobile,40000000,Wert von 2016-06 rückwärts gehalten,ja
 2016-02,Dota 2,PC,12529412,interpoliert zwischen 2015-01 und 2016-06,ja
+2016-02,GTA 5,PC/Konsole,8440171,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-02,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-03,Angry Birds,Mobile,200000000,Wert von 2014-09 fortgeschrieben,ja
 2016-03,Candy Crush Saga,PC/Mobile,165672727,interpoliert zwischen 2013-09 und 2016-06,ja
@@ -462,6 +474,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-03,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2016-03,Minecraft,PC/Konsole/Mobile,40000000,Wert von 2016-06 rückwärts gehalten,ja
 2016-03,Dota 2,PC,12647059,interpoliert zwischen 2015-01 und 2016-06,ja
+2016-03,GTA 5,PC/Konsole,8528205,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-03,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-04,Candy Crush Saga,PC/Mobile,166781818,interpoliert zwischen 2013-09 und 2016-06,ja
 2016-04,Subway Surfers,Mobile,121666667,interpoliert zwischen 2014-06 und 2018-06,ja
@@ -469,6 +482,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-04,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2016-04,Minecraft,PC/Konsole/Mobile,40000000,Wert von 2016-06 rückwärts gehalten,ja
 2016-04,Dota 2,PC,12764706,interpoliert zwischen 2015-01 und 2016-06,ja
+2016-04,GTA 5,PC/Konsole,8616239,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-04,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-05,Candy Crush Saga,PC/Mobile,167890909,interpoliert zwischen 2013-09 und 2016-06,ja
 2016-05,Subway Surfers,Mobile,120833333,interpoliert zwischen 2014-06 und 2018-06,ja
@@ -476,6 +490,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-05,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2016-05,Minecraft,PC/Konsole/Mobile,40000000,Wert von 2016-06 rückwärts gehalten,ja
 2016-05,Dota 2,PC,12882353,interpoliert zwischen 2015-01 und 2016-06,ja
+2016-05,GTA 5,PC/Konsole,8704274,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-05,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-06,Candy Crush Saga,PC/Mobile,169000000,https://www.guinnessworldrecords.com/world-records/417777-most-played-mobile-videogame-current,ja
 2016-06,Subway Surfers,Mobile,120000000,interpoliert zwischen 2014-06 und 2018-06,ja
@@ -483,6 +498,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-06,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2016-06,Minecraft,PC/Konsole/Mobile,40000000,https://www.businessofapps.com/data/minecraft-statistics/,nein
 2016-06,Dota 2,PC,13000000,https://www.statista.com/statistics/607472/DOTA2-users-number,nein
+2016-06,GTA 5,PC/Konsole,8792308,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-06,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-07,Pokémon GO,Mobile,232000000,https://www.businessofapps.com/data/pokemon-go-statistics/,ja
 2016-07,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
@@ -491,6 +507,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-07,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2016-07,Minecraft,PC/Konsole/Mobile,41888889,interpoliert zwischen 2016-06 und 2017-12,ja
 2016-07,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2016-07,GTA 5,PC/Konsole,8880342,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-07,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-08,Pokémon GO,Mobile,213444444,interpoliert zwischen 2016-07 und 2017-04,ja
 2016-08,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
@@ -499,6 +516,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-08,Call of Duty,PC/Konsole,46000000,interpoliert zwischen 2015-09 und 2016-09,ja
 2016-08,Minecraft,PC/Konsole/Mobile,43777778,interpoliert zwischen 2016-06 und 2017-12,ja
 2016-08,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2016-08,GTA 5,PC/Konsole,8968376,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-08,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-09,Pokémon GO,Mobile,194888889,interpoliert zwischen 2016-07 und 2017-04,ja
 2016-09,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
@@ -508,6 +526,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-09,Call of Duty,PC/Konsole,46000000,https://www.fool.com/investing/2018/08/27/is-this-activision-blizzards-biggest-weakness.aspx,nein
 2016-09,Minecraft,PC/Konsole/Mobile,45666667,interpoliert zwischen 2016-06 und 2017-12,ja
 2016-09,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2016-09,GTA 5,PC/Konsole,9056410,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-09,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-10,Pokémon GO,Mobile,176333333,interpoliert zwischen 2016-07 und 2017-04,ja
 2016-10,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
@@ -517,6 +536,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-10,Minecraft,PC/Konsole/Mobile,47555556,interpoliert zwischen 2016-06 und 2017-12,ja
 2016-10,Call of Duty,PC/Konsole,46111111,interpoliert zwischen 2016-09 und 2017-06,ja
 2016-10,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2016-10,GTA 5,PC/Konsole,9144444,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-10,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-11,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2016-11,Pokémon GO,Mobile,157777778,interpoliert zwischen 2016-07 und 2017-04,ja
@@ -526,6 +546,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-11,Roblox,PC/Konsole/Mobile,48000000,Wert von 2017-03 rückwärts gehalten,ja
 2016-11,Call of Duty,PC/Konsole,46222222,interpoliert zwischen 2016-09 und 2017-06,ja
 2016-11,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2016-11,GTA 5,PC/Konsole,9232479,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-11,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2016-12,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2016-12,Pokémon GO,Mobile,139222222,interpoliert zwischen 2016-07 und 2017-04,ja
@@ -535,6 +556,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2016-12,Roblox,PC/Konsole/Mobile,48000000,Wert von 2017-03 rückwärts gehalten,ja
 2016-12,Call of Duty,PC/Konsole,46333333,interpoliert zwischen 2016-09 und 2017-06,ja
 2016-12,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2016-12,GTA 5,PC/Konsole,9320513,interpoliert zwischen 2015-09 und 2025-06,ja
 2016-12,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2017-01,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-01,Pokémon GO,Mobile,120666667,interpoliert zwischen 2016-07 und 2017-04,ja
@@ -544,6 +566,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-01,Roblox,PC/Konsole/Mobile,48000000,Wert von 2017-03 rückwärts gehalten,ja
 2017-01,Call of Duty,PC/Konsole,46444444,interpoliert zwischen 2016-09 und 2017-06,ja
 2017-01,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-01,GTA 5,PC/Konsole,9408547,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-01,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2017-02,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-02,Subway Surfers,Mobile,113333333,interpoliert zwischen 2014-06 und 2018-06,ja
@@ -553,6 +576,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-02,Roblox,PC/Konsole/Mobile,48000000,Wert von 2017-03 rückwärts gehalten,ja
 2017-02,Call of Duty,PC/Konsole,46555556,interpoliert zwischen 2016-09 und 2017-06,ja
 2017-02,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-02,GTA 5,PC/Konsole,9496581,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-02,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2017-03,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-03,Subway Surfers,Mobile,112500000,interpoliert zwischen 2014-06 und 2018-06,ja
@@ -562,6 +586,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-03,Roblox,PC/Konsole/Mobile,48000000,https://backlinko.com/roblox-users,nein
 2017-03,Call of Duty,PC/Konsole,46666667,interpoliert zwischen 2016-09 und 2017-06,ja
 2017-03,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-03,GTA 5,PC/Konsole,9584615,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-03,World of Warcraft,PC,5500000,Wert von 2015-09 fortgeschrieben,ja
 2017-04,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-04,Subway Surfers,Mobile,111666667,interpoliert zwischen 2014-06 und 2018-06,ja
@@ -571,6 +596,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-04,Roblox,PC/Konsole/Mobile,50000000,interpoliert zwischen 2017-03 und 2017-07,ja
 2017-04,Call of Duty,PC/Konsole,46777778,interpoliert zwischen 2016-09 und 2017-06,ja
 2017-04,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-04,GTA 5,PC/Konsole,9672650,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-05,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-05,Subway Surfers,Mobile,110833333,interpoliert zwischen 2014-06 und 2018-06,ja
 2017-05,League of Legends,PC,100000000,Wert von 2016-09 fortgeschrieben,ja
@@ -579,6 +605,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-05,Roblox,PC/Konsole/Mobile,52000000,interpoliert zwischen 2017-03 und 2017-07,ja
 2017-05,Call of Duty,PC/Konsole,46888889,interpoliert zwischen 2016-09 und 2017-06,ja
 2017-05,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-05,GTA 5,PC/Konsole,9760684,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-06,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-06,Subway Surfers,Mobile,110000000,interpoliert zwischen 2014-06 und 2018-06,ja
 2017-06,League of Legends,PC,100000000,Wert von 2016-09 fortgeschrieben,ja
@@ -587,6 +614,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-06,Roblox,PC/Konsole/Mobile,54000000,interpoliert zwischen 2017-03 und 2017-07,ja
 2017-06,Call of Duty,PC/Konsole,47000000,https://www.fool.com/investing/2018/08/27/is-this-activision-blizzards-biggest-weakness.aspx,nein
 2017-06,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-06,GTA 5,PC/Konsole,9848718,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-07,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-07,Subway Surfers,Mobile,109166667,interpoliert zwischen 2014-06 und 2018-06,ja
 2017-07,League of Legends,PC,100000000,Wert von 2016-09 fortgeschrieben,ja
@@ -595,6 +623,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-07,Roblox,PC/Konsole/Mobile,56000000,https://backlinko.com/roblox-users,nein
 2017-07,Call of Duty,PC/Konsole,47666667,interpoliert zwischen 2017-06 und 2017-09,ja
 2017-07,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-07,GTA 5,PC/Konsole,9936752,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-08,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-08,Subway Surfers,Mobile,108333333,interpoliert zwischen 2014-06 und 2018-06,ja
 2017-08,League of Legends,PC,100000000,Wert von 2016-09 fortgeschrieben,ja
@@ -603,6 +632,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-08,Roblox,PC/Konsole/Mobile,57600000,interpoliert zwischen 2017-07 und 2017-12,ja
 2017-08,Call of Duty,PC/Konsole,48333333,interpoliert zwischen 2017-06 und 2017-09,ja
 2017-08,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-08,GTA 5,PC/Konsole,10024786,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-09,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-09,Subway Surfers,Mobile,107500000,interpoliert zwischen 2014-06 und 2018-06,ja
 2017-09,League of Legends,PC,100000000,Wert von 2016-09 fortgeschrieben,ja
@@ -611,6 +641,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-09,Roblox,PC/Konsole/Mobile,59200000,interpoliert zwischen 2017-07 und 2017-12,ja
 2017-09,Call of Duty,PC/Konsole,49000000,https://investor.activision.com/static-files/e5ab0529-01d1-4b1c-83d9-37451efe1cf2,nein
 2017-09,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-09,GTA 5,PC/Konsole,10112821,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-10,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-10,Subway Surfers,Mobile,106666667,interpoliert zwischen 2014-06 und 2018-06,ja
 2017-10,Pokémon GO,Mobile,102846154,interpoliert zwischen 2017-04 und 2018-05,ja
@@ -619,6 +650,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-10,Roblox,PC/Konsole/Mobile,60800000,interpoliert zwischen 2017-07 und 2017-12,ja
 2017-10,Call of Duty,PC/Konsole,51000000,interpoliert zwischen 2017-09 und 2017-12,ja
 2017-10,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-10,GTA 5,PC/Konsole,10200855,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-10,Fortnite,PC/Konsole,7118182,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
 2017-11,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-11,Pokémon GO,Mobile,109153846,interpoliert zwischen 2017-04 und 2018-05,ja
@@ -629,6 +661,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-11,Call of Duty,PC/Konsole,53000000,interpoliert zwischen 2017-09 und 2017-12,ja
 2017-11,Fortnite,PC/Konsole,14236364,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
 2017-11,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-11,GTA 5,PC/Konsole,10288889,interpoliert zwischen 2015-09 und 2025-06,ja
 2017-12,Candy Crush Saga,PC/Mobile,169000000,Wert von 2016-06 fortgeschrieben,ja
 2017-12,Pokémon GO,Mobile,115461538,interpoliert zwischen 2017-04 und 2018-05,ja
 2017-12,Subway Surfers,Mobile,105000000,interpoliert zwischen 2014-06 und 2018-06,ja
@@ -638,6 +671,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2017-12,Call of Duty,PC/Konsole,55000000,https://www.fool.com/investing/2018/08/27/is-this-activision-blizzards-biggest-weakness.aspx,nein
 2017-12,Fortnite,PC/Konsole,21354545,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
 2017-12,Dota 2,PC,13000000,Wert von 2016-06 fortgeschrieben,ja
+2017-12,GTA 5,PC/Konsole,10376923,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-01,Pokémon GO,Mobile,121769231,interpoliert zwischen 2017-04 und 2018-05,ja
 2018-01,Subway Surfers,Mobile,104166667,interpoliert zwischen 2014-06 und 2018-06,ja
 2018-01,League of Legends,PC,100000000,Wert von 2016-09 fortgeschrieben,ja
@@ -645,6 +679,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-01,Roblox,PC/Konsole/Mobile,64666667,interpoliert zwischen 2017-12 und 2018-09,ja
 2018-01,Call of Duty,PC/Konsole,53666667,interpoliert zwischen 2017-12 und 2018-03,ja
 2018-01,Fortnite,PC/Konsole,28472727,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
+2018-01,GTA 5,PC/Konsole,10464957,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-02,Pokémon GO,Mobile,128076923,interpoliert zwischen 2017-04 und 2018-05,ja
 2018-02,Subway Surfers,Mobile,103333333,interpoliert zwischen 2014-06 und 2018-06,ja
 2018-02,League of Legends,PC,100000000,Wert von 2016-09 fortgeschrieben,ja
@@ -652,6 +687,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-02,Roblox,PC/Konsole/Mobile,65333333,interpoliert zwischen 2017-12 und 2018-09,ja
 2018-02,Call of Duty,PC/Konsole,52333333,interpoliert zwischen 2017-12 und 2018-03,ja
 2018-02,Fortnite,PC/Konsole,35590909,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
+2018-02,GTA 5,PC/Konsole,10552991,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-03,Pokémon GO,Mobile,134384615,interpoliert zwischen 2017-04 und 2018-05,ja
 2018-03,Subway Surfers,Mobile,102500000,interpoliert zwischen 2014-06 und 2018-06,ja
 2018-03,League of Legends,PC,100000000,Wert von 2016-09 fortgeschrieben,ja
@@ -659,12 +695,14 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-03,Roblox,PC/Konsole/Mobile,66000000,interpoliert zwischen 2017-12 und 2018-09,ja
 2018-03,Call of Duty,PC/Konsole,51000000,https://www.fool.com/investing/2018/08/27/is-this-activision-blizzards-biggest-weakness.aspx,nein
 2018-03,Fortnite,PC/Konsole,42709091,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
+2018-03,GTA 5,PC/Konsole,10641026,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-04,Pokémon GO,Mobile,140692308,interpoliert zwischen 2017-04 und 2018-05,ja
 2018-04,Subway Surfers,Mobile,101666667,interpoliert zwischen 2014-06 und 2018-06,ja
 2018-04,Minecraft,PC/Konsole/Mobile,80800000,interpoliert zwischen 2017-12 und 2018-10,ja
 2018-04,Roblox,PC/Konsole/Mobile,66666667,interpoliert zwischen 2017-12 und 2018-09,ja
 2018-04,Fortnite,PC/Konsole/Mobile,49827273,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
 2018-04,Call of Duty,PC/Konsole,49000000,interpoliert zwischen 2018-03 und 2018-06,ja
+2018-04,GTA 5,PC/Konsole,10729060,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-04,PUBG Mobile,Mobile,9090909,Rampe ab Start 2018-03 bis Beleg 2019-02 (interpoliert),ja
 2018-05,Pokémon GO,Mobile,147000000,https://www.gamespot.com/articles/how-pokemon-go-recaptured-attention-in-2018/1100-6463825,nein
 2018-05,Subway Surfers,Mobile,100833333,interpoliert zwischen 2014-06 und 2018-06,ja
@@ -673,6 +711,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-05,Fortnite,PC/Konsole/Mobile,56945455,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
 2018-05,Call of Duty,PC/Konsole,47000000,interpoliert zwischen 2018-03 und 2018-06,ja
 2018-05,PUBG Mobile,Mobile,18181818,Rampe ab Start 2018-03 bis Beleg 2019-02 (interpoliert),ja
+2018-05,GTA 5,PC/Konsole,10817094,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-06,Pokémon GO,Mobile,143384615,interpoliert zwischen 2018-05 und 2019-06,ja
 2018-06,Subway Surfers,Mobile,100000000,https://www.pocketgamer.biz/interview/71122/seven-years-on-sybo-games-subway-surfers-2-5-billion-downloads/,nein
 2018-06,Minecraft,PC/Konsole/Mobile,84200000,interpoliert zwischen 2017-12 und 2018-10,ja
@@ -680,6 +719,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-06,Fortnite,PC/Konsole/Mobile,64063636,Rampe ab Start 2017-09 bis Beleg 2018-08 (interpoliert),ja
 2018-06,Call of Duty,PC/Konsole,45000000,https://www.fool.com/investing/2018/08/27/is-this-activision-blizzards-biggest-weakness.aspx,nein
 2018-06,PUBG Mobile,Mobile,27272727,Rampe ab Start 2018-03 bis Beleg 2019-02 (interpoliert),ja
+2018-06,GTA 5,PC/Konsole,10905128,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-07,Pokémon GO,Mobile,139769231,interpoliert zwischen 2018-05 und 2019-06,ja
 2018-07,Subway Surfers,Mobile,100877193,interpoliert zwischen 2018-06 und 2023-03,ja
 2018-07,Minecraft,PC/Konsole/Mobile,85900000,interpoliert zwischen 2017-12 und 2018-10,ja
@@ -687,6 +727,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-07,Roblox,PC/Konsole/Mobile,68666667,interpoliert zwischen 2017-12 und 2018-09,ja
 2018-07,Call of Duty,PC/Konsole,46333333,interpoliert zwischen 2018-06 und 2018-12,ja
 2018-07,PUBG Mobile,Mobile,36363636,Rampe ab Start 2018-03 bis Beleg 2019-02 (interpoliert),ja
+2018-07,GTA 5,PC/Konsole,10993162,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-08,Pokémon GO,Mobile,136153846,interpoliert zwischen 2018-05 und 2019-06,ja
 2018-08,Subway Surfers,Mobile,101754386,interpoliert zwischen 2018-06 und 2023-03,ja
 2018-08,Minecraft,PC/Konsole/Mobile,87600000,interpoliert zwischen 2017-12 und 2018-10,ja
@@ -694,6 +735,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-08,Roblox,PC/Konsole/Mobile,69333333,interpoliert zwischen 2017-12 und 2018-09,ja
 2018-08,Call of Duty,PC/Konsole,47666667,interpoliert zwischen 2018-06 und 2018-12,ja
 2018-08,PUBG Mobile,Mobile,45454545,Rampe ab Start 2018-03 bis Beleg 2019-02 (interpoliert),ja
+2018-08,GTA 5,PC/Konsole,11081197,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-09,Pokémon GO,Mobile,132538462,interpoliert zwischen 2018-05 und 2019-06,ja
 2018-09,Honor of Kings,Mobile,119000000,Wert von 2019-03 rückwärts gehalten,ja
 2018-09,Subway Surfers,Mobile,102631579,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -702,6 +744,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-09,Roblox,PC/Konsole/Mobile,70000000,https://techcrunch.com/2019/04/08/roblox-hits-milestone-of-90m-monthly-active-users,nein
 2018-09,PUBG Mobile,Mobile,54545455,Rampe ab Start 2018-03 bis Beleg 2019-02 (interpoliert),ja
 2018-09,Call of Duty,PC/Konsole,49000000,interpoliert zwischen 2018-06 und 2018-12,ja
+2018-09,GTA 5,PC/Konsole,11169231,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-10,Pokémon GO,Mobile,128923077,interpoliert zwischen 2018-05 und 2019-06,ja
 2018-10,Honor of Kings,Mobile,119000000,Wert von 2019-03 rückwärts gehalten,ja
 2018-10,Subway Surfers,Mobile,103508772,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -710,6 +753,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-10,Roblox,PC/Konsole/Mobile,72857143,interpoliert zwischen 2018-09 und 2019-04,ja
 2018-10,PUBG Mobile,Mobile,63636364,Rampe ab Start 2018-03 bis Beleg 2019-02 (interpoliert),ja
 2018-10,Call of Duty,PC/Konsole,50333333,interpoliert zwischen 2018-06 und 2018-12,ja
+2018-10,GTA 5,PC/Konsole,11257265,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-11,Pokémon GO,Mobile,125307692,interpoliert zwischen 2018-05 und 2019-06,ja
 2018-11,Honor of Kings,Mobile,119000000,Wert von 2019-03 rückwärts gehalten,ja
 2018-11,Subway Surfers,Mobile,104385965,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -718,6 +762,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-11,Roblox,PC/Konsole/Mobile,75714286,interpoliert zwischen 2018-09 und 2019-04,ja
 2018-11,PUBG Mobile,Mobile,72727273,Rampe ab Start 2018-03 bis Beleg 2019-02 (interpoliert),ja
 2018-11,Call of Duty,PC/Konsole,51666667,interpoliert zwischen 2018-06 und 2018-12,ja
+2018-11,GTA 5,PC/Konsole,11345299,interpoliert zwischen 2015-09 und 2025-06,ja
 2018-12,Pokémon GO,Mobile,121692308,interpoliert zwischen 2018-05 und 2019-06,ja
 2018-12,Honor of Kings,Mobile,119000000,Wert von 2019-03 rückwärts gehalten,ja
 2018-12,Subway Surfers,Mobile,105263158,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -726,6 +771,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2018-12,Roblox,PC/Konsole/Mobile,78571429,interpoliert zwischen 2018-09 und 2019-04,ja
 2018-12,Fortnite,PC/Konsole/Mobile,75506452,interpoliert zwischen 2018-08 und 2023-10,ja
 2018-12,Call of Duty,PC/Konsole,53000000,https://investor.activision.com/static-files/5b87a908-81d3-4c0f-bfe3-3924141b75b6,nein
+2018-12,GTA 5,PC/Konsole,11433333,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-01,Honor of Kings,Mobile,119000000,Wert von 2019-03 rückwärts gehalten,ja
 2019-01,Pokémon GO,Mobile,118076923,interpoliert zwischen 2018-05 und 2019-06,ja
 2019-01,Subway Surfers,Mobile,106140351,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -734,6 +780,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-01,Roblox,PC/Konsole/Mobile,81428571,interpoliert zwischen 2018-09 und 2019-04,ja
 2019-01,Fortnite,PC/Konsole/Mobile,74808065,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-01,Call of Duty,PC/Konsole,56916667,interpoliert zwischen 2018-12 und 2019-12,ja
+2019-01,GTA 5,PC/Konsole,11521368,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-02,Honor of Kings,Mobile,119000000,Wert von 2019-03 rückwärts gehalten,ja
 2019-02,Pokémon GO,Mobile,114461538,interpoliert zwischen 2018-05 und 2019-06,ja
 2019-02,Subway Surfers,Mobile,107017544,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -742,6 +789,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-02,Roblox,PC/Konsole/Mobile,84285714,interpoliert zwischen 2018-09 und 2019-04,ja
 2019-02,Fortnite,PC/Konsole/Mobile,74109677,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-02,Call of Duty,PC/Konsole,60833333,interpoliert zwischen 2018-12 und 2019-12,ja
+2019-02,GTA 5,PC/Konsole,11609402,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-03,Honor of Kings,Mobile,119000000,https://statista.com/statistics/1004699/china-number-of-monthly-active-users-of-tencent-mobile-game-honour-of-kings,nein
 2019-03,Pokémon GO,Mobile,110846154,interpoliert zwischen 2018-05 und 2019-06,ja
 2019-03,Subway Surfers,Mobile,107894737,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -750,6 +798,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-03,Roblox,PC/Konsole/Mobile,87142857,interpoliert zwischen 2018-09 und 2019-04,ja
 2019-03,Fortnite,PC/Konsole/Mobile,73411290,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-03,Call of Duty,PC/Konsole,64750000,interpoliert zwischen 2018-12 und 2019-12,ja
+2019-03,GTA 5,PC/Konsole,11697436,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-04,Honor of Kings,Mobile,119500000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-04,Subway Surfers,Mobile,108771930,interpoliert zwischen 2018-06 und 2023-03,ja
 2019-04,Pokémon GO,Mobile,107230769,interpoliert zwischen 2018-05 und 2019-06,ja
@@ -758,6 +807,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-04,Roblox,PC/Konsole/Mobile,90000000,https://techcrunch.com/2019/04/08/roblox-hits-milestone-of-90m-monthly-active-users,nein
 2019-04,Fortnite,PC/Konsole/Mobile,72712903,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-04,Call of Duty,PC/Konsole,68666667,interpoliert zwischen 2018-12 und 2019-12,ja
+2019-04,GTA 5,PC/Konsole,11785470,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-05,Honor of Kings,Mobile,120000000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-05,Subway Surfers,Mobile,109649123,interpoliert zwischen 2018-06 und 2023-03,ja
 2019-05,Minecraft,PC/Konsole/Mobile,104363636,interpoliert zwischen 2018-10 und 2019-09,ja
@@ -766,6 +816,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-05,Roblox,PC/Konsole/Mobile,92500000,interpoliert zwischen 2019-04 und 2019-08,ja
 2019-05,Call of Duty,PC/Konsole,72583333,interpoliert zwischen 2018-12 und 2019-12,ja
 2019-05,Fortnite,PC/Konsole/Mobile,72014516,interpoliert zwischen 2018-08 und 2023-10,ja
+2019-05,GTA 5,PC/Konsole,11873504,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-06,Honor of Kings,Mobile,120500000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-06,Subway Surfers,Mobile,110526316,interpoliert zwischen 2018-06 und 2023-03,ja
 2019-06,Minecraft,PC/Konsole/Mobile,106272727,interpoliert zwischen 2018-10 und 2019-09,ja
@@ -774,6 +825,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-06,Roblox,PC/Konsole/Mobile,95000000,interpoliert zwischen 2019-04 und 2019-08,ja
 2019-06,Call of Duty,PC/Konsole,76500000,interpoliert zwischen 2018-12 und 2019-12,ja
 2019-06,Fortnite,PC/Konsole/Mobile,71316129,interpoliert zwischen 2018-08 und 2023-10,ja
+2019-06,GTA 5,PC/Konsole,11961538,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-07,Honor of Kings,Mobile,121000000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-07,Subway Surfers,Mobile,111403509,interpoliert zwischen 2018-06 und 2023-03,ja
 2019-07,Minecraft,PC/Konsole/Mobile,108181818,interpoliert zwischen 2018-10 und 2019-09,ja
@@ -782,6 +834,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-07,Roblox,PC/Konsole/Mobile,97500000,interpoliert zwischen 2019-04 und 2019-08,ja
 2019-07,Call of Duty,PC/Konsole,80416667,interpoliert zwischen 2018-12 und 2019-12,ja
 2019-07,Fortnite,PC/Konsole/Mobile,70617742,interpoliert zwischen 2018-08 und 2023-10,ja
+2019-07,GTA 5,PC/Konsole,12049573,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-08,Honor of Kings,Mobile,121500000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-08,Subway Surfers,Mobile,112280702,interpoliert zwischen 2018-06 und 2023-03,ja
 2019-08,Minecraft,PC/Konsole/Mobile,110090909,interpoliert zwischen 2018-10 und 2019-09,ja
@@ -791,6 +844,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-08,Call of Duty,PC/Konsole,84333333,interpoliert zwischen 2018-12 und 2019-12,ja
 2019-08,Fortnite,PC/Konsole/Mobile,69919355,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-08,Counter-Strike,PC,24000000,Wert von 2020-02 rückwärts gehalten,ja
+2019-08,GTA 5,PC/Konsole,12137607,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-09,Honor of Kings,Mobile,122000000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-09,Subway Surfers,Mobile,113157895,interpoliert zwischen 2018-06 und 2023-03,ja
 2019-09,Minecraft,PC/Konsole/Mobile,112000000,https://www.videogameschronicle.com/news/minecraft-has-over-112-million-players-every-month/,nein
@@ -800,6 +854,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-09,Call of Duty,PC/Konsole,88250000,interpoliert zwischen 2018-12 und 2019-12,ja
 2019-09,Fortnite,PC/Konsole/Mobile,69220968,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-09,Counter-Strike,PC,24000000,Wert von 2020-02 rückwärts gehalten,ja
+2019-09,GTA 5,PC/Konsole,12225641,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-10,Honor of Kings,Mobile,122500000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-10,Subway Surfers,Mobile,114035088,interpoliert zwischen 2018-06 und 2023-03,ja
 2019-10,Minecraft,PC/Konsole/Mobile,113421053,interpoliert zwischen 2019-09 und 2021-04,ja
@@ -809,6 +864,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-10,Call of Duty,PC/Konsole/Mobile,92166667,interpoliert zwischen 2018-12 und 2019-12,ja
 2019-10,Fortnite,PC/Konsole/Mobile,68522581,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-10,Counter-Strike,PC,24000000,Wert von 2020-02 rückwärts gehalten,ja
+2019-10,GTA 5,PC/Konsole,12313675,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-11,Honor of Kings,Mobile,123000000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-11,Subway Surfers,Mobile,114912281,interpoliert zwischen 2018-06 und 2023-03,ja
 2019-11,Minecraft,PC/Konsole/Mobile,114842105,interpoliert zwischen 2019-09 und 2021-04,ja
@@ -818,6 +874,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-11,Call of Duty,PC/Konsole/Mobile,96083333,interpoliert zwischen 2018-12 und 2019-12,ja
 2019-11,Fortnite,PC/Konsole/Mobile,67824194,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-11,Counter-Strike,PC,24000000,Wert von 2020-02 rückwärts gehalten,ja
+2019-11,GTA 5,PC/Konsole,12401709,interpoliert zwischen 2015-09 und 2025-06,ja
 2019-12,Honor of Kings,Mobile,123500000,interpoliert zwischen 2019-03 und 2024-03,ja
 2019-12,Minecraft,PC/Konsole/Mobile,116263158,interpoliert zwischen 2019-09 und 2021-04,ja
 2019-12,Subway Surfers,Mobile,115789474,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -827,6 +884,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2019-12,Pokémon GO,Mobile,96666667,interpoliert zwischen 2019-06 und 2022-06,ja
 2019-12,Fortnite,PC/Konsole/Mobile,67125806,interpoliert zwischen 2018-08 und 2023-10,ja
 2019-12,Counter-Strike,PC,24000000,Wert von 2020-02 rückwärts gehalten,ja
+2019-12,GTA 5,PC/Konsole,12489744,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-01,Honor of Kings,Mobile,124000000,interpoliert zwischen 2019-03 und 2024-03,ja
 2020-01,Minecraft,PC/Konsole/Mobile,117684211,interpoliert zwischen 2019-09 und 2021-04,ja
 2020-01,Subway Surfers,Mobile,116666667,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -836,6 +894,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-01,Pokémon GO,Mobile,96111111,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-01,Fortnite,PC/Konsole/Mobile,66427419,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-01,Counter-Strike,PC,24000000,Wert von 2020-02 rückwärts gehalten,ja
+2020-01,GTA 5,PC/Konsole,12577778,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-02,Honor of Kings,Mobile,124500000,interpoliert zwischen 2019-03 und 2024-03,ja
 2020-02,Minecraft,PC/Konsole/Mobile,119105263,interpoliert zwischen 2019-09 und 2021-04,ja
 2020-02,Subway Surfers,Mobile,117543860,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -845,6 +904,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-02,Pokémon GO,Mobile,95555556,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-02,Fortnite,PC/Konsole/Mobile,65729032,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-02,Counter-Strike,PC,24000000,https://www.tweaktown.com/news/71420/counter-strike-had-24-million-monthly-active-users-in-february-2020/index.html,ja
+2020-02,GTA 5,PC/Konsole,12665812,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-03,Honor of Kings,Mobile,125000000,interpoliert zwischen 2019-03 und 2024-03,ja
 2020-03,Roblox,PC/Konsole/Mobile,124800000,interpoliert zwischen 2020-02 und 2020-07,ja
 2020-03,Minecraft,PC/Konsole/Mobile,120526316,interpoliert zwischen 2019-09 und 2021-04,ja
@@ -854,6 +914,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-03,Pokémon GO,Mobile,95000000,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-03,Fortnite,PC/Konsole/Mobile,65030645,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-03,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-03,GTA 5,PC/Konsole,12753846,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-04,Roblox,PC/Konsole/Mobile,134600000,interpoliert zwischen 2020-02 und 2020-07,ja
 2020-04,Honor of Kings,Mobile,125500000,interpoliert zwischen 2019-03 und 2024-03,ja
 2020-04,Minecraft,PC/Konsole/Mobile,121947368,interpoliert zwischen 2019-09 und 2021-04,ja
@@ -863,6 +924,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-04,Pokémon GO,Mobile,94444444,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-04,Fortnite,PC/Konsole/Mobile,64332258,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-04,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-04,GTA 5,PC/Konsole,12841880,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-05,Roblox,PC/Konsole/Mobile,144400000,interpoliert zwischen 2020-02 und 2020-07,ja
 2020-05,Honor of Kings,Mobile,126000000,interpoliert zwischen 2019-03 und 2024-03,ja
 2020-05,Minecraft,PC/Konsole/Mobile,123368421,interpoliert zwischen 2019-09 und 2021-04,ja
@@ -872,6 +934,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-05,Pokémon GO,Mobile,93888889,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-05,Fortnite,PC/Konsole/Mobile,63633871,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-05,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-05,GTA 5,PC/Konsole,12929915,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-06,Roblox,PC/Konsole/Mobile,154200000,interpoliert zwischen 2020-02 und 2020-07,ja
 2020-06,Honor of Kings,Mobile,126500000,interpoliert zwischen 2019-03 und 2024-03,ja
 2020-06,Minecraft,PC/Konsole/Mobile,124789474,interpoliert zwischen 2019-09 und 2021-04,ja
@@ -881,6 +944,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-06,Pokémon GO,Mobile,93333333,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-06,Fortnite,PC/Konsole/Mobile,62935484,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-06,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-06,GTA 5,PC/Konsole,13017949,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-07,Roblox,PC/Konsole/Mobile,164000000,https://webrazzi.com/2020/08/17/roblox-aylik-aktif-164-milyon-kullaniciya-ulasti/,nein
 2020-07,Honor of Kings,Mobile,127000000,interpoliert zwischen 2019-03 und 2024-03,ja
 2020-07,Minecraft,PC/Konsole/Mobile,126210526,interpoliert zwischen 2019-09 und 2021-04,ja
@@ -891,6 +955,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-07,Pokémon GO,Mobile,92777778,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-07,Fortnite,PC/Konsole/Mobile,62237097,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-07,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-07,GTA 5,PC/Konsole,13105983,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-07,Valorant,PC,1166667,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2020-08,Among Us,PC/Mobile,200000000,Rampe ab Start 2020-06 bis Beleg 2020-11 (interpoliert),ja
 2020-08,Roblox,PC/Konsole/Mobile,168000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -902,6 +967,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-08,Pokémon GO,Mobile,92222222,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-08,Fortnite,PC/Konsole/Mobile,61538710,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-08,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-08,GTA 5,PC/Konsole,13194017,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-08,Valorant,PC,2333333,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2020-09,Among Us,PC/Mobile,300000000,Rampe ab Start 2020-06 bis Beleg 2020-11 (interpoliert),ja
 2020-09,Roblox,PC/Konsole/Mobile,172000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -912,6 +978,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-09,Pokémon GO,Mobile,91666667,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-09,Fortnite,PC/Konsole/Mobile,60840323,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-09,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-09,GTA 5,PC/Konsole,13282051,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-09,Valorant,PC,3500000,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2020-10,Among Us,PC/Mobile,400000000,Rampe ab Start 2020-06 bis Beleg 2020-11 (interpoliert),ja
 2020-10,Roblox,PC/Konsole/Mobile,176000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -922,6 +989,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-10,Pokémon GO,Mobile,91111111,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-10,Fortnite,PC/Konsole/Mobile,60141935,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-10,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-10,GTA 5,PC/Konsole,13370085,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-10,Valorant,PC,4666667,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2020-11,Among Us,PC/Mobile,500000000,https://www.innersloth.com/press-kit-among-us/,nein
 2020-11,Roblox,PC/Konsole/Mobile,180000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -932,6 +1000,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-11,Pokémon GO,Mobile,90555556,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-11,Fortnite,PC/Konsole/Mobile,59443548,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-11,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-11,GTA 5,PC/Konsole,13458120,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-11,Valorant,PC,5833333,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2020-12,Among Us,PC/Konsole/Mobile,445714286,interpoliert zwischen 2020-11 und 2021-06,ja
 2020-12,Roblox,PC/Konsole/Mobile,184000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -942,6 +1011,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2020-12,Pokémon GO,Mobile,90000000,interpoliert zwischen 2019-06 und 2022-06,ja
 2020-12,Fortnite,PC/Konsole/Mobile,58745161,interpoliert zwischen 2018-08 und 2023-10,ja
 2020-12,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2020-12,GTA 5,PC/Konsole,13546154,interpoliert zwischen 2015-09 und 2025-06,ja
 2020-12,Valorant,PC,7000000,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2021-01,Among Us,PC/Konsole/Mobile,391428571,interpoliert zwischen 2020-11 und 2021-06,ja
 2021-01,Roblox,PC/Konsole/Mobile,188000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -952,6 +1022,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-01,Pokémon GO,Mobile,89444444,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-01,Fortnite,PC/Konsole/Mobile,58046774,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-01,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2021-01,GTA 5,PC/Konsole,13634188,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-01,Valorant,PC,8166667,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2021-02,Among Us,PC/Konsole/Mobile,337142857,interpoliert zwischen 2020-11 und 2021-06,ja
 2021-02,Roblox,PC/Konsole/Mobile,192000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -962,6 +1033,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-02,Pokémon GO,Mobile,88888889,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-02,Fortnite,PC/Konsole/Mobile,57348387,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-02,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2021-02,GTA 5,PC/Konsole,13722222,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-02,Valorant,PC,9333333,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2021-03,Among Us,PC/Konsole/Mobile,282857143,interpoliert zwischen 2020-11 und 2021-06,ja
 2021-03,Roblox,PC/Konsole/Mobile,196000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -972,6 +1044,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-03,Pokémon GO,Mobile,88333333,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-03,Fortnite,PC/Konsole/Mobile,56650000,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-03,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2021-03,GTA 5,PC/Konsole,13810256,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-03,Valorant,PC,10500000,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2021-04,Among Us,PC/Konsole/Mobile,228571429,interpoliert zwischen 2020-11 und 2021-06,ja
 2021-04,Roblox,PC/Konsole/Mobile,200000000,interpoliert zwischen 2020-07 und 2023-05,ja
@@ -982,6 +1055,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-04,Pokémon GO,Mobile,87777778,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-04,Fortnite,PC/Konsole/Mobile,55951613,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-04,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2021-04,GTA 5,PC/Konsole,13898291,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-04,Valorant,PC,11666667,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2021-05,Roblox,PC/Konsole/Mobile,204000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2021-05,Among Us,PC/Konsole/Mobile,174285714,interpoliert zwischen 2020-11 und 2021-06,ja
@@ -992,6 +1066,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-05,Pokémon GO,Mobile,87222222,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-05,Fortnite,PC/Konsole/Mobile,55253226,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-05,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2021-05,GTA 5,PC/Konsole,13986325,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-05,Valorant,PC,12833333,Rampe ab Start 2020-06 bis Beleg 2021-06 (interpoliert),ja
 2021-06,Roblox,PC/Konsole/Mobile,208000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2021-06,Minecraft,PC/Konsole/Mobile,140000000,interpoliert zwischen 2021-04 und 2021-08,ja
@@ -1002,6 +1077,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-06,Pokémon GO,Mobile,86666667,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-06,Fortnite,PC/Konsole/Mobile,54554839,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-06,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
+2021-06,GTA 5,PC/Konsole,14074359,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-06,Valorant,PC,14000000,https://headphonesaddict.com/valorant-players/,nein
 2021-07,Roblox,PC/Konsole/Mobile,212000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2021-07,Minecraft,PC/Konsole/Mobile,140500000,interpoliert zwischen 2021-04 und 2021-08,ja
@@ -1013,6 +1089,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-07,Fortnite,PC/Konsole/Mobile,53856452,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-07,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
 2021-07,Valorant,PC,14575000,interpoliert zwischen 2021-06 und 2022-06,ja
+2021-07,GTA 5,PC/Konsole,14162393,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-08,Roblox,PC/Konsole/Mobile,216000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2021-08,Minecraft,PC/Konsole/Mobile,141000000,https://windowscentral.com/minecraft-live-2021-numbers-update,nein
 2021-08,Honor of Kings,Mobile,133500000,interpoliert zwischen 2019-03 und 2024-03,ja
@@ -1023,6 +1100,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-08,Fortnite,PC/Konsole/Mobile,53158065,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-08,Counter-Strike,PC,24000000,Wert von 2020-02 fortgeschrieben,ja
 2021-08,Valorant,PC,15150000,interpoliert zwischen 2021-06 und 2022-06,ja
+2021-08,GTA 5,PC/Konsole,14250427,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-09,Roblox,PC/Konsole/Mobile,220000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2021-09,Minecraft,PC/Konsole/Mobile,141280000,interpoliert zwischen 2021-08 und 2025-10,ja
 2021-09,Subway Surfers,Mobile,134210526,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1032,6 +1110,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-09,Pokémon GO,Mobile,85000000,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-09,Fortnite,PC/Konsole/Mobile,52459677,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-09,Valorant,PC,15725000,interpoliert zwischen 2021-06 und 2022-06,ja
+2021-09,GTA 5,PC/Konsole,14338462,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-10,Roblox,PC/Konsole/Mobile,224000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2021-10,Minecraft,PC/Konsole/Mobile,141560000,interpoliert zwischen 2021-08 und 2025-10,ja
 2021-10,Subway Surfers,Mobile,135087719,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1041,6 +1120,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-10,Pokémon GO,Mobile,84444444,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-10,Fortnite,PC/Konsole/Mobile,51761290,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-10,Valorant,PC,16300000,interpoliert zwischen 2021-06 und 2022-06,ja
+2021-10,GTA 5,PC/Konsole,14426496,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-11,Roblox,PC/Konsole/Mobile,228000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2021-11,Minecraft,PC/Konsole/Mobile,141840000,interpoliert zwischen 2021-08 und 2025-10,ja
 2021-11,Subway Surfers,Mobile,135964912,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1050,6 +1130,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-11,Pokémon GO,Mobile,83888889,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-11,Fortnite,PC/Konsole/Mobile,51062903,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-11,Valorant,PC,16875000,interpoliert zwischen 2021-06 und 2022-06,ja
+2021-11,GTA 5,PC/Konsole,14514530,interpoliert zwischen 2015-09 und 2025-06,ja
 2021-12,Roblox,PC/Konsole/Mobile,232000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2021-12,Minecraft,PC/Konsole/Mobile,142120000,interpoliert zwischen 2021-08 und 2025-10,ja
 2021-12,Subway Surfers,Mobile,136842105,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1059,6 +1140,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2021-12,Pokémon GO,Mobile,83333333,interpoliert zwischen 2019-06 und 2022-06,ja
 2021-12,Fortnite,PC/Konsole/Mobile,50364516,interpoliert zwischen 2018-08 und 2023-10,ja
 2021-12,Valorant,PC,17450000,interpoliert zwischen 2021-06 und 2022-06,ja
+2021-12,GTA 5,PC/Konsole,14602564,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-01,Roblox,PC/Konsole/Mobile,236000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-01,Minecraft,PC/Konsole/Mobile,142400000,interpoliert zwischen 2021-08 und 2025-10,ja
 2022-01,Subway Surfers,Mobile,137719298,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1068,6 +1150,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-01,Among Us,PC/Konsole/Mobile,79166667,interpoliert zwischen 2021-06 und 2022-06,ja
 2022-01,Fortnite,PC/Konsole/Mobile,49666129,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-01,Valorant,PC,18025000,interpoliert zwischen 2021-06 und 2022-06,ja
+2022-01,GTA 5,PC/Konsole,14690598,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-02,Roblox,PC/Konsole/Mobile,240000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-02,Minecraft,PC/Konsole/Mobile,142680000,interpoliert zwischen 2021-08 und 2025-10,ja
 2022-02,Subway Surfers,Mobile,138596491,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1077,6 +1160,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-02,Among Us,PC/Konsole/Mobile,73333333,interpoliert zwischen 2021-06 und 2022-06,ja
 2022-02,Fortnite,PC/Konsole/Mobile,48967742,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-02,Valorant,PC,18600000,interpoliert zwischen 2021-06 und 2022-06,ja
+2022-02,GTA 5,PC/Konsole,14778632,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-03,Roblox,PC/Konsole/Mobile,244000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-03,Minecraft,PC/Konsole/Mobile,142960000,interpoliert zwischen 2021-08 und 2025-10,ja
 2022-03,Subway Surfers,Mobile,139473684,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1086,6 +1170,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-03,Among Us,PC/Konsole/Mobile,67500000,interpoliert zwischen 2021-06 und 2022-06,ja
 2022-03,Fortnite,PC/Konsole/Mobile,48269355,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-03,Valorant,PC,19175000,interpoliert zwischen 2021-06 und 2022-06,ja
+2022-03,GTA 5,PC/Konsole,14866667,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-04,Roblox,PC/Konsole/Mobile,248000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-04,Minecraft,PC/Konsole/Mobile,143240000,interpoliert zwischen 2021-08 und 2025-10,ja
 2022-04,Subway Surfers,Mobile,140350877,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1095,6 +1180,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-04,Among Us,PC/Konsole/Mobile,61666667,interpoliert zwischen 2021-06 und 2022-06,ja
 2022-04,Fortnite,PC/Konsole/Mobile,47570968,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-04,Valorant,PC,19750000,interpoliert zwischen 2021-06 und 2022-06,ja
+2022-04,GTA 5,PC/Konsole,14954701,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-05,Roblox,PC/Konsole/Mobile,252000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-05,Minecraft,PC/Konsole/Mobile,143520000,interpoliert zwischen 2021-08 und 2025-10,ja
 2022-05,Subway Surfers,Mobile,141228070,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1104,6 +1190,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-05,Among Us,PC/Konsole/Mobile,55833333,interpoliert zwischen 2021-06 und 2022-06,ja
 2022-05,Fortnite,PC/Konsole/Mobile,46872581,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-05,Valorant,PC,20325000,interpoliert zwischen 2021-06 und 2022-06,ja
+2022-05,GTA 5,PC/Konsole,15042735,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-06,Roblox,PC/Konsole/Mobile,256000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-06,Minecraft,PC/Konsole/Mobile,143800000,interpoliert zwischen 2021-08 und 2025-10,ja
 2022-06,Subway Surfers,Mobile,142105263,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1113,6 +1200,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-06,Among Us,PC/Konsole/Mobile,50000000,https://www.businessofapps.com/data/among-us-statistics/,ja
 2022-06,Fortnite,PC/Konsole/Mobile,46174194,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-06,Valorant,PC,20900000,https://www.dexerto.com/valorant/how-many-people-play-valorant-player-count-tracker-2022-1668158/,ja
+2022-06,GTA 5,PC/Konsole,15130769,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-07,Roblox,PC/Konsole/Mobile,260000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-07,Minecraft,PC/Konsole/Mobile,144080000,interpoliert zwischen 2021-08 und 2025-10,ja
 2022-07,Subway Surfers,Mobile,142982456,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1122,6 +1210,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-07,Among Us,PC/Konsole/Mobile,48333333,interpoliert zwischen 2022-06 und 2023-06,ja
 2022-07,Fortnite,PC/Konsole/Mobile,45475806,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-07,Valorant,PC,21403571,interpoliert zwischen 2022-06 und 2024-10,ja
+2022-07,GTA 5,PC/Konsole,15218803,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-08,Roblox,PC/Konsole/Mobile,264000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-08,Minecraft,PC/Konsole/Mobile,144360000,interpoliert zwischen 2021-08 und 2025-10,ja
 2022-08,Subway Surfers,Mobile,143859649,interpoliert zwischen 2018-06 und 2023-03,ja
@@ -1131,6 +1220,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-08,Among Us,PC/Konsole/Mobile,46666667,interpoliert zwischen 2022-06 und 2023-06,ja
 2022-08,Fortnite,PC/Konsole/Mobile,44777419,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-08,Valorant,PC,21907143,interpoliert zwischen 2022-06 und 2024-10,ja
+2022-08,GTA 5,PC/Konsole,15306838,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-09,Roblox,PC/Konsole/Mobile,268000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-09,Subway Surfers,Mobile,144736842,interpoliert zwischen 2018-06 und 2023-03,ja
 2022-09,Minecraft,PC/Konsole/Mobile,144640000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1140,6 +1230,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-09,Among Us,PC/Konsole/Mobile,45000000,interpoliert zwischen 2022-06 und 2023-06,ja
 2022-09,Fortnite,PC/Konsole/Mobile,44079032,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-09,Valorant,PC,22410714,interpoliert zwischen 2022-06 und 2024-10,ja
+2022-09,GTA 5,PC/Konsole,15394872,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-10,Roblox,PC/Konsole/Mobile,272000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-10,Subway Surfers,Mobile,145614035,interpoliert zwischen 2018-06 und 2023-03,ja
 2022-10,Minecraft,PC/Konsole/Mobile,144920000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1149,6 +1240,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-10,Fortnite,PC/Konsole/Mobile,43380645,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-10,Among Us,PC/Konsole/Mobile,43333333,interpoliert zwischen 2022-06 und 2023-06,ja
 2022-10,Valorant,PC,22914286,interpoliert zwischen 2022-06 und 2024-10,ja
+2022-10,GTA 5,PC/Konsole,15482906,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-11,Roblox,PC/Konsole/Mobile,276000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-11,Subway Surfers,Mobile,146491228,interpoliert zwischen 2018-06 und 2023-03,ja
 2022-11,Minecraft,PC/Konsole/Mobile,145200000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1158,6 +1250,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-11,Fortnite,PC/Konsole/Mobile,42682258,interpoliert zwischen 2018-08 und 2023-10,ja
 2022-11,Among Us,PC/Konsole/Mobile,41666667,interpoliert zwischen 2022-06 und 2023-06,ja
 2022-11,Valorant,PC,23417857,interpoliert zwischen 2022-06 und 2024-10,ja
+2022-11,GTA 5,PC/Konsole,15570940,interpoliert zwischen 2015-09 und 2025-06,ja
 2022-12,Roblox,PC/Konsole/Mobile,280000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2022-12,Subway Surfers,Mobile,147368421,interpoliert zwischen 2018-06 und 2023-03,ja
 2022-12,Minecraft,PC/Konsole/Mobile,145480000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1168,6 +1261,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2022-12,Among Us,PC/Konsole/Mobile,40000000,interpoliert zwischen 2022-06 und 2023-06,ja
 2022-12,Valorant,PC,23921429,interpoliert zwischen 2022-06 und 2024-10,ja
 2022-12,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 rückwärts gehalten,ja
+2022-12,GTA 5,PC/Konsole,15658974,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-01,Roblox,PC/Konsole/Mobile,284000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2023-01,Subway Surfers,Mobile,148245614,interpoliert zwischen 2018-06 und 2023-03,ja
 2023-01,Minecraft,PC/Konsole/Mobile,145760000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1178,6 +1272,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-01,Among Us,PC/Konsole/Mobile,38333333,interpoliert zwischen 2022-06 und 2023-06,ja
 2023-01,Valorant,PC,24425000,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-01,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 rückwärts gehalten,ja
+2023-01,GTA 5,PC/Konsole,15747009,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-02,Roblox,PC/Konsole/Mobile,288000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2023-02,Subway Surfers,Mobile,149122807,interpoliert zwischen 2018-06 und 2023-03,ja
 2023-02,Minecraft,PC/Konsole/Mobile,146040000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1188,6 +1283,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-02,Among Us,PC/Konsole/Mobile,36666667,interpoliert zwischen 2022-06 und 2023-06,ja
 2023-02,Valorant,PC,24928571,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-02,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 rückwärts gehalten,ja
+2023-02,GTA 5,PC/Konsole,15835043,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-03,Roblox,PC/Konsole/Mobile,292000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2023-03,Subway Surfers,Mobile,150000000,https://sybogames.com/press/4-billion-downloads,nein
 2023-03,Minecraft,PC/Konsole/Mobile,146320000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1198,6 +1294,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-03,Among Us,PC/Konsole/Mobile,35000000,interpoliert zwischen 2022-06 und 2023-06,ja
 2023-03,Valorant,PC,25432143,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-03,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 rückwärts gehalten,ja
+2023-03,GTA 5,PC/Konsole,15923077,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-04,Roblox,PC/Konsole/Mobile,296000000,interpoliert zwischen 2020-07 und 2023-05,ja
 2023-04,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-04,Minecraft,PC/Konsole/Mobile,146600000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1208,6 +1305,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-04,Among Us,PC/Konsole/Mobile,33333333,interpoliert zwischen 2022-06 und 2023-06,ja
 2023-04,Valorant,PC,25935714,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-04,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 rückwärts gehalten,ja
+2023-04,GTA 5,PC/Konsole,16011111,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-05,Roblox,PC/Konsole/Mobile,300000000,https://searchengineland.com/guide/roblox-users,ja
 2023-05,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-05,Minecraft,PC/Konsole/Mobile,146880000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1218,6 +1316,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-05,Among Us,PC/Konsole/Mobile,31666667,interpoliert zwischen 2022-06 und 2023-06,ja
 2023-05,Valorant,PC,26439286,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-05,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 rückwärts gehalten,ja
+2023-05,GTA 5,PC/Konsole,16099145,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-06,Roblox,PC/Konsole/Mobile,301368421,interpoliert zwischen 2023-05 und 2024-12,ja
 2023-06,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-06,Minecraft,PC/Konsole/Mobile,147160000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1228,6 +1327,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-06,Among Us,PC/Konsole/Mobile,30000000,https://www.businessofapps.com/data/among-us-statistics/,ja
 2023-06,Valorant,PC,26942857,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-06,Apex Legends,PC/Konsole,18000000,https://www.tweaktown.com/news/92723/call-of-duty-may-have-over-5x-more-monthly-active-players-than-apex-legends/index.html,nein
+2023-06,GTA 5,PC/Konsole,16187179,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-07,Roblox,PC/Konsole/Mobile,302736842,interpoliert zwischen 2023-05 und 2024-12,ja
 2023-07,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-07,Minecraft,PC/Konsole/Mobile,147440000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1238,6 +1338,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-07,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2023-07,Valorant,PC,27446429,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-07,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2023-07,GTA 5,PC/Konsole,16275214,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-08,Roblox,PC/Konsole/Mobile,304105263,interpoliert zwischen 2023-05 und 2024-12,ja
 2023-08,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-08,Minecraft,PC/Konsole/Mobile,147720000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1248,6 +1349,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-08,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2023-08,Valorant,PC,27950000,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-08,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2023-08,GTA 5,PC/Konsole,16363248,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-09,Roblox,PC/Konsole/Mobile,305473684,interpoliert zwischen 2023-05 und 2024-12,ja
 2023-09,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-09,Minecraft,PC/Konsole/Mobile,148000000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1258,6 +1360,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-09,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2023-09,Valorant,PC,28453571,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-09,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2023-09,GTA 5,PC/Konsole,16451282,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-10,Roblox,PC/Konsole/Mobile,306842105,interpoliert zwischen 2023-05 und 2024-12,ja
 2023-10,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-10,Minecraft,PC/Konsole/Mobile,148280000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1268,6 +1371,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-10,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2023-10,Valorant,PC,28957143,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-10,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2023-10,GTA 5,PC/Konsole,16539316,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-11,Roblox,PC/Konsole/Mobile,308210526,interpoliert zwischen 2023-05 und 2024-12,ja
 2023-11,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-11,Minecraft,PC/Konsole/Mobile,148560000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1278,6 +1382,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-11,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2023-11,Valorant,PC,29460714,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-11,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2023-11,GTA 5,PC/Konsole,16627350,interpoliert zwischen 2015-09 und 2025-06,ja
 2023-12,Roblox,PC/Konsole/Mobile,309578947,interpoliert zwischen 2023-05 und 2024-12,ja
 2023-12,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2023-12,Minecraft,PC/Konsole/Mobile,148840000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1288,6 +1393,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2023-12,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2023-12,Valorant,PC,29964286,interpoliert zwischen 2022-06 und 2024-10,ja
 2023-12,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2023-12,GTA 5,PC/Konsole,16715385,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-01,Roblox,PC/Konsole/Mobile,310947368,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-01,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2024-01,Minecraft,PC/Konsole/Mobile,149120000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1298,6 +1404,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-01,Valorant,PC,30467857,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-01,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2024-01,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-01,GTA 5,PC/Konsole,16803419,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-02,Roblox,PC/Konsole/Mobile,312315789,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-02,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2024-02,Minecraft,PC/Konsole/Mobile,149400000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1308,6 +1415,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-02,Valorant,PC,30971429,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-02,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2024-02,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-02,GTA 5,PC/Konsole,16891453,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-03,Roblox,PC/Konsole/Mobile,313684211,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-03,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
 2024-03,Minecraft,PC/Konsole/Mobile,149680000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1318,6 +1426,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-03,Valorant,PC,31475000,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-03,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2024-03,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-03,GTA 5,PC/Konsole,16979487,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-04,Roblox,PC/Konsole/Mobile,315052632,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-04,Honor of Kings,Mobile,155529412,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-04,Subway Surfers,Mobile,150000000,Wert von 2023-03 fortgeschrieben,ja
@@ -1328,6 +1437,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-04,Valorant,PC,31978571,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-04,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2024-04,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-04,GTA 5,PC/Konsole,17067521,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-05,Roblox,PC/Konsole/Mobile,316421053,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-05,Honor of Kings,Mobile,162058824,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-05,Minecraft,PC/Konsole/Mobile,150240000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1338,6 +1448,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-05,Valorant,PC,32482143,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-05,Among Us,PC/Konsole/Mobile,30000000,interpoliert zwischen 2023-06 und 2024-06,ja
 2024-05,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-05,GTA 5,PC/Konsole,17155556,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-06,Roblox,PC/Konsole/Mobile,317789474,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-06,Honor of Kings,Mobile,168588235,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-06,Minecraft,PC/Konsole/Mobile,150520000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1348,6 +1459,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-06,Valorant,PC/Konsole,32985714,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-06,Among Us,PC/Konsole/Mobile,30000000,https://www.businessofapps.com/data/among-us-statistics/,ja
 2024-06,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-06,GTA 5,PC/Konsole,17243590,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-07,Roblox,PC/Konsole/Mobile,319157895,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-07,Honor of Kings,Mobile,175117647,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-07,Minecraft,PC/Konsole/Mobile,150800000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1358,6 +1470,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-07,Valorant,PC/Konsole,33489286,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-07,Among Us,PC/Konsole/Mobile,29791667,interpoliert zwischen 2024-06 und 2026-06,ja
 2024-07,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-07,GTA 5,PC/Konsole,17331624,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-08,Roblox,PC/Konsole/Mobile,320526316,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-08,Honor of Kings,Mobile,181647059,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-08,Minecraft,PC/Konsole/Mobile,151080000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1368,6 +1481,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-08,Valorant,PC/Konsole,33992857,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-08,Among Us,PC/Konsole/Mobile,29583333,interpoliert zwischen 2024-06 und 2026-06,ja
 2024-08,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-08,GTA 5,PC/Konsole,17419658,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-09,Roblox,PC/Konsole/Mobile,321894737,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-09,Honor of Kings,Mobile,188176471,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-09,Minecraft,PC/Konsole/Mobile,151360000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1378,6 +1492,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-09,Valorant,PC/Konsole,34496429,interpoliert zwischen 2022-06 und 2024-10,ja
 2024-09,Among Us,PC/Konsole/Mobile,29375000,interpoliert zwischen 2024-06 und 2026-06,ja
 2024-09,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-09,GTA 5,PC/Konsole,17507692,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-10,Roblox,PC/Konsole/Mobile,323263158,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-10,Honor of Kings,Mobile,194705882,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-10,Minecraft,PC/Konsole/Mobile,151640000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1387,6 +1502,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-10,Valorant,PC/Konsole,35000000,https://www.techlila.com/valorant-player-count/,nein
 2024-10,Among Us,PC/Konsole/Mobile,29166667,interpoliert zwischen 2024-06 und 2026-06,ja
 2024-10,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-10,GTA 5,PC/Konsole,17595726,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-11,Roblox,PC/Konsole/Mobile,324631579,interpoliert zwischen 2023-05 und 2024-12,ja
 2024-11,Honor of Kings,Mobile,201235294,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-11,Minecraft,PC/Konsole/Mobile,151920000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1396,6 +1512,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-11,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2024-11,Among Us,PC/Konsole/Mobile,28958333,interpoliert zwischen 2024-06 und 2026-06,ja
 2024-11,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-11,GTA 5,PC/Konsole,17683761,interpoliert zwischen 2015-09 und 2025-06,ja
 2024-12,Roblox,PC/Konsole/Mobile,326000000,https://techpoint.africa/guide/roblox-user-demographics/,ja
 2024-12,Honor of Kings,Mobile,207764706,interpoliert zwischen 2024-03 und 2025-08,ja
 2024-12,Minecraft,PC/Konsole/Mobile,152200000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1406,6 +1523,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2024-12,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2024-12,Among Us,PC/Konsole/Mobile,28750000,interpoliert zwischen 2024-06 und 2026-06,ja
 2024-12,Apex Legends,PC/Konsole,18000000,Wert von 2023-06 fortgeschrieben,ja
+2024-12,GTA 5,PC/Konsole,17771795,interpoliert zwischen 2015-09 und 2025-06,ja
 2025-01,Roblox,PC/Konsole/Mobile,335000000,interpoliert zwischen 2024-12 und 2025-06,ja
 2025-01,Honor of Kings,Mobile,214294118,interpoliert zwischen 2024-03 und 2025-08,ja
 2025-01,Minecraft,PC/Konsole/Mobile,152480000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1413,6 +1531,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-01,Fortnite,PC/Konsole/Mobile,88709677,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-01,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-01,Among Us,PC/Konsole/Mobile,28541667,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-01,GTA 5,PC/Konsole,17859829,interpoliert zwischen 2015-09 und 2025-06,ja
 2025-02,Roblox,PC/Konsole/Mobile,344000000,interpoliert zwischen 2024-12 und 2025-06,ja
 2025-02,Honor of Kings,Mobile,220823529,interpoliert zwischen 2024-03 und 2025-08,ja
 2025-02,Minecraft,PC/Konsole/Mobile,152760000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1420,6 +1539,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-02,Fortnite,PC/Konsole/Mobile,87903226,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-02,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-02,Among Us,PC/Konsole/Mobile,28333333,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-02,GTA 5,PC/Konsole,17947863,interpoliert zwischen 2015-09 und 2025-06,ja
 2025-03,Roblox,PC/Konsole/Mobile,353000000,interpoliert zwischen 2024-12 und 2025-06,ja
 2025-03,Honor of Kings,Mobile,227352941,interpoliert zwischen 2024-03 und 2025-08,ja
 2025-03,Minecraft,PC/Konsole/Mobile,153040000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1427,6 +1547,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-03,Fortnite,PC/Konsole/Mobile,87096774,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-03,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-03,Among Us,PC/Konsole/Mobile,28125000,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-03,GTA 5,PC/Konsole,18035897,interpoliert zwischen 2015-09 und 2025-06,ja
 2025-04,Roblox,PC/Konsole/Mobile,362000000,interpoliert zwischen 2024-12 und 2025-06,ja
 2025-04,Honor of Kings,Mobile,233882353,interpoliert zwischen 2024-03 und 2025-08,ja
 2025-04,Minecraft,PC/Konsole/Mobile,153320000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1434,6 +1555,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-04,Fortnite,PC/Konsole/Mobile,86290323,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-04,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-04,Among Us,PC/Konsole/Mobile,27916667,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-04,GTA 5,PC/Konsole,18123932,interpoliert zwischen 2015-09 und 2025-06,ja
 2025-05,Roblox,PC/Konsole/Mobile,371000000,interpoliert zwischen 2024-12 und 2025-06,ja
 2025-05,Honor of Kings,Mobile,240411765,interpoliert zwischen 2024-03 und 2025-08,ja
 2025-05,Minecraft,PC/Konsole/Mobile,153600000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1441,6 +1563,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-05,Fortnite,PC/Konsole/Mobile,85483871,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-05,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-05,Among Us,PC/Konsole/Mobile,27708333,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-05,GTA 5,PC/Konsole,18211966,interpoliert zwischen 2015-09 und 2025-06,ja
 2025-06,Roblox,PC/Konsole/Mobile,380000000,https://www.windowscentral.com/gaming/teens-becoming-millionaires-making-games-in-roblox,ja
 2025-06,Honor of Kings,Mobile,246941176,interpoliert zwischen 2024-03 und 2025-08,ja
 2025-06,Minecraft,PC/Konsole/Mobile,153880000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1448,6 +1571,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-06,Fortnite,PC/Konsole/Mobile,84677419,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-06,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-06,Among Us,PC/Konsole/Mobile,27500000,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-06,GTA 5,PC/Konsole,18300000,https://www.shanethegamer.com/research/gta-online-statistics/,ja
 2025-07,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2025-07,Honor of Kings,Mobile,253470588,interpoliert zwischen 2024-03 und 2025-08,ja
 2025-07,Minecraft,PC/Konsole/Mobile,154160000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1455,6 +1579,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-07,Fortnite,PC/Konsole/Mobile,83870968,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-07,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-07,Among Us,PC/Konsole/Mobile,27291667,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-07,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2025-08,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2025-08,Honor of Kings,Mobile,260000000,https://www.pocketgamer.biz/honor-of-kings-surpasses-260m-global-maus,nein
 2025-08,Minecraft,PC/Konsole/Mobile,154440000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1462,6 +1587,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-08,Fortnite,PC/Konsole/Mobile,83064516,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-08,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-08,Among Us,PC/Konsole/Mobile,27083333,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-08,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2025-09,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2025-09,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2025-09,Minecraft,PC/Konsole/Mobile,154720000,interpoliert zwischen 2021-08 und 2025-10,ja
@@ -1469,6 +1595,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-09,Fortnite,PC/Konsole/Mobile,82258065,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-09,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-09,Among Us,PC/Konsole/Mobile,26875000,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-09,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2025-10,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2025-10,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2025-10,Minecraft,PC/Konsole/Mobile,155000000,https://hosthavoc.com/blog/minecraft-statistics,nein
@@ -1476,6 +1603,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-10,Fortnite,PC/Konsole/Mobile,81451613,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-10,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-10,Among Us,PC/Konsole/Mobile,26666667,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-10,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2025-11,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2025-11,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2025-11,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
@@ -1483,6 +1611,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-11,Fortnite,PC/Konsole/Mobile,80645161,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-11,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-11,Among Us,PC/Konsole/Mobile,26458333,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-11,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2025-12,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2025-12,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2025-12,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
@@ -1490,6 +1619,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2025-12,Fortnite,PC/Konsole/Mobile,79838710,interpoliert zwischen 2023-11 und 2026-06,ja
 2025-12,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2025-12,Among Us,PC/Konsole/Mobile,26250000,interpoliert zwischen 2024-06 und 2026-06,ja
+2025-12,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-01,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-01,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-01,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
@@ -1497,6 +1627,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2026-01,Fortnite,PC/Konsole/Mobile,79032258,interpoliert zwischen 2023-11 und 2026-06,ja
 2026-01,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2026-01,Among Us,PC/Konsole/Mobile,26041667,interpoliert zwischen 2024-06 und 2026-06,ja
+2026-01,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-02,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-02,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-02,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
@@ -1504,6 +1635,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2026-02,Fortnite,PC/Konsole/Mobile,78225806,interpoliert zwischen 2023-11 und 2026-06,ja
 2026-02,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2026-02,Among Us,PC/Konsole/Mobile,25833333,interpoliert zwischen 2024-06 und 2026-06,ja
+2026-02,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-03,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-03,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-03,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
@@ -1511,6 +1643,7 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2026-03,Fortnite,PC/Konsole/Mobile,77419355,interpoliert zwischen 2023-11 und 2026-06,ja
 2026-03,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2026-03,Among Us,PC/Konsole/Mobile,25625000,interpoliert zwischen 2024-06 und 2026-06,ja
+2026-03,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-04,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-04,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-04,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
@@ -1518,45 +1651,54 @@ monat,spiel,plattform,spieler,quelle,geschaetzt
 2026-04,Fortnite,PC/Konsole/Mobile,76612903,interpoliert zwischen 2023-11 und 2026-06,ja
 2026-04,Valorant,PC/Konsole,35000000,Wert von 2024-10 fortgeschrieben,ja
 2026-04,Among Us,PC/Konsole/Mobile,25416667,interpoliert zwischen 2024-06 und 2026-06,ja
+2026-04,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-05,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-05,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-05,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
 2026-05,Mobile Legends,Mobile,110000000,Wert von 2025-06 fortgeschrieben,ja
 2026-05,Fortnite,PC/Konsole/Mobile,75806452,interpoliert zwischen 2023-11 und 2026-06,ja
 2026-05,Among Us,PC/Konsole/Mobile,25208333,interpoliert zwischen 2024-06 und 2026-06,ja
+2026-05,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-06,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-06,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-06,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
 2026-06,Mobile Legends,Mobile,110000000,Wert von 2025-06 fortgeschrieben,ja
 2026-06,Fortnite,PC/Konsole/Mobile,75000000,https://www.pcgamer.com/au/how-many-people-are-playing-fortnite,nein
 2026-06,Among Us,PC/Konsole/Mobile,25000000,https://www.blog.udonis.co/mobile-marketing/mobile-games/among-us-player-count,ja
+2026-06,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-07,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-07,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-07,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
 2026-07,Mobile Legends,Mobile,110000000,Wert von 2025-06 fortgeschrieben,ja
 2026-07,Fortnite,PC/Konsole/Mobile,75000000,Wert von 2026-06 fortgeschrieben,ja
 2026-07,Among Us,PC/Konsole/Mobile,25000000,Wert von 2026-06 fortgeschrieben,ja
+2026-07,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-08,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-08,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-08,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
 2026-08,Mobile Legends,Mobile,110000000,Wert von 2025-06 fortgeschrieben,ja
 2026-08,Fortnite,PC/Konsole/Mobile,75000000,Wert von 2026-06 fortgeschrieben,ja
 2026-08,Among Us,PC/Konsole/Mobile,25000000,Wert von 2026-06 fortgeschrieben,ja
+2026-08,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-09,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-09,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-09,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
 2026-09,Mobile Legends,Mobile,110000000,Wert von 2025-06 fortgeschrieben,ja
 2026-09,Fortnite,PC/Konsole/Mobile,75000000,Wert von 2026-06 fortgeschrieben,ja
 2026-09,Among Us,PC/Konsole/Mobile,25000000,Wert von 2026-06 fortgeschrieben,ja
+2026-09,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-10,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-10,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-10,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
 2026-10,Mobile Legends,Mobile,110000000,Wert von 2025-06 fortgeschrieben,ja
 2026-10,Fortnite,PC/Konsole/Mobile,75000000,Wert von 2026-06 fortgeschrieben,ja
 2026-10,Among Us,PC/Konsole/Mobile,25000000,Wert von 2026-06 fortgeschrieben,ja
+2026-10,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
 2026-11,Roblox,PC/Konsole/Mobile,380000000,Wert von 2025-06 fortgeschrieben,ja
 2026-11,Honor of Kings,Mobile,260000000,Wert von 2025-08 fortgeschrieben,ja
 2026-11,Minecraft,PC/Konsole/Mobile,155000000,Wert von 2025-10 fortgeschrieben,ja
 2026-11,Mobile Legends,Mobile,110000000,Wert von 2025-06 fortgeschrieben,ja
 2026-11,Fortnite,PC/Konsole/Mobile,75000000,Wert von 2026-06 fortgeschrieben,ja
+2026-11,GTA 6,Konsole,39000000,https://www.pushsquare.com/news/2026/11/gta-6-officially-the-biggest-launch-in-playstation-history-with-over-39-million-players,nein
 2026-11,Among Us,PC/Konsole/Mobile,25000000,Wert von 2026-06 fortgeschrieben,ja
+2026-11,GTA 5,PC/Konsole,18300000,Wert von 2025-06 fortgeschrieben,ja
