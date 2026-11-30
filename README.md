@@ -43,11 +43,14 @@ Einzelne Teile: `scripts/daten_bauen.py`, `scripts/quellen_bauen.py`, `scripts/l
 **Plattform-Videos.** Publisher schlüsseln MAU fast nie nach Plattform auf. Ein Spiel erscheint daher mit seiner **Gesamt-MAU** in jedem Plattform-Video, auf dessen Plattform es im jeweiligen Monat erschienen war (z. B. Fortnite ab 04/2018 auch in „Mobile“, Roblox ab 10/2015 auch in „Konsole“, Call of Duty ab 10/2019 auch in „Mobile“). Die Spalte `plattform` in `spiele.csv` gibt das je Monat an. Im Konsolen-Video gibt es vor 2015 nur Call of Duty, weil für Konsolen-Titel aus dieser Zeit keine MAU-Zahlen veröffentlicht wurden.
 
 **Darstellung.**
-- Top 10 nach Spielerzahl. Werte und Platzierungen werden zwischen den Monaten mit Smoothstep-Easing interpoliert, neue Spiele werden an ihrem Platz ein- und ausgeblendet.
-- Die x-Achse skaliert weich auf den größten Wert mit „runden“ Gitterlinien.
+- Kopf: Kategorie-Pille (gelb), Titel und Zeile „seit 2011 · monatlich aktive Spieler“. Dunkler Verlaufshintergrund mit weichen Farbflächen.
+- Top 10 mit Platzziffern links. Balken mit abgerundeten, geglätteten Enden, Farbverlauf, Glanzkante und Schatten. Feste Farbe je Spiel (`scripts/spiele_config.py`).
+- Zahlen ausgeschrieben mit deutschem Tausenderpunkt (z. B. „380.000.000“), auf volle Tausend gerundet. So zählen die Werte beim Abspielen sichtbar hoch und runter.
+- Werte und Platzierungen werden zwischen den Monaten mit Smoothstep-Easing interpoliert. Neue Spiele werden an ihrem Platz ein- und ausgeblendet.
+- Die x-Achse skaliert weich auf den größten Wert, mit gestrichelten Gitterlinien.
 - Der Spielname steht im Balken. Ist der Balken dafür zu kurz, steht der Name klein unter der Zahl rechts neben dem Logo, damit nichts abgeschnitten wird oder überlappt.
-- Feste Farbe je Spiel (`scripts/spiele_config.py`).
-- Logos sitzen als abgerundete Badges am Balkenende (weißer bzw. dunkler Hintergrund je nach Logohelligkeit). Fehlt ein Logo, erscheint ein farbiger Kreis mit Initialen.
+- Logos sitzen als runde Badges mit Ring in Spielfarbe am Balkenende. Fehlt ein Logo, erscheint ein farbiger Kreis mit Initialen.
+- Unten: Monat und Jahr groß, daneben „Top 10 zusammen“ (Summe der zehn Balken), darunter eine Zeitleiste 2011–2026 mit Fortschrittspunkt und der Hinweis „Daten teils geschätzt – Quellen in der Beschreibung“.
 - Schrift: Inter (OFL, in `fonts/` beigelegt, damit es unter Windows identisch aussieht).
 - Start- und Endbild stehen 1 bzw. 3 Sekunden. Gesamtlänge pro Video 118 s.
 
